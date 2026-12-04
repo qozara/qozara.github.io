@@ -18,6 +18,9 @@
             --text: #0f1115;
             --accent: #00d2ff;
             --accent-purple: #8b5cf6;
+            --canary-accent: #b45309;
+            --canary-badge-bg: rgba(180, 83, 9, 0.12);
+            --canary-badge-border: rgba(180, 83, 9, 0.45);
             --muted: #666;
             --border: #eaeaea;
 
@@ -31,6 +34,9 @@
             :root {
                 --bg: #050508;
                 --text: #f8f9fa;
+                --canary-accent: #fbbf24;
+                --canary-badge-bg: rgba(251, 191, 36, 0.15);
+                --canary-badge-border: rgba(251, 191, 36, 0.4);
                 --muted: #a0a0a0;
                 --border: #1f2937;
             }
@@ -292,8 +298,8 @@
                         sovereignty via Google Drive.</p>
                 </a>
                 <a href="https://quodo.qozara.org" class="card project-card">
-                    <span class="badge" style="background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.4);">Canary</span>
-                    <h3 style="color: #f59e0b;">Quodo</h3>
+                    <span class="badge" style="background: var(--canary-badge-bg); color: var(--canary-accent); border: 1px solid var(--canary-badge-border);">Canary</span>
+                    <h3 style="color: var(--canary-accent);">Quodo</h3>
                     <p>Our live canary-first AI task manager. Built on the full Qozara stack to dogfood experimental
                         agent bridges and sync upgrades before production rollout (unstable by design).</p>
                 </a>
